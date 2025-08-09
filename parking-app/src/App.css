@@ -1,0 +1,19 @@
+/* App-specific styles */
+.App {
+  text-align: center;
+}
+
+/* Add any app-specific overrides here if needed */
+@media (max-width: 768px) {
+  .AppWrapper {
+    margin: 10px;
+    border-radius: 16px;
+  }
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 480px) {
+  .AppContainer {
+    padding: 10px;
+  }
+}
