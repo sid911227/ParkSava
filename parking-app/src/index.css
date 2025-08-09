@@ -1,0 +1,9 @@
+/* Base styles - minimal to avoid conflicts with App.css */
+html {
+  scroll-behavior: smooth;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
